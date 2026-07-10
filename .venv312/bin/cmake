@@ -1,0 +1,8 @@
+#!/bin/sh
+'''exec' "/Users/sumitsah/Downloads/attendance sys/.venv312/bin/python3.12" "$0" "$@"
+' '''
+import sys
+from cmake import cmake
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(cmake())
